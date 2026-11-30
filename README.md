@@ -39,9 +39,9 @@ Leadership:
 - Shawon Choudhory — Co-founder & Derector: https://www.facebook.com/md.shawon.chowdhury.947470
 
 
-Visit: https://nepsenx.pages.dev
+Visit: https://nepsenx.us.ci
 
-## Contact: nepsenx@gmail.com
+## Contact: contact@nepsenx.us.ci
 
 # NepsenX's Sub-Company
 
@@ -58,6 +58,8 @@ NepsenX operates through multiple specialized divisions, each focused on a disti
 
 NepsenX Intelligence is the AI research and development division of NepsenX. It designs and develops intelligent software, AI assistants, automation tools, machine learning solutions, and next-generation digital experiences for consumers and businesses.
 
+Visit: https://Intelligence.nepsenx.us.ci
+
 ## Products
 
 <details><summary><strong> Oracus AI </strong></summary> 
@@ -67,7 +69,7 @@ NepsenX Intelligence is the AI research and development division of NepsenX. It 
   
 ### Oracus AI
 The world's first autonomous self-trained-thinking-enloving-adupting agentic AI Model.powered by NepsenX .hyper-scale ai, agentic artificial intelligence, self-training ai, autonomous automation, virtual compute architecture, infinite algorithmic reasoning, enterprise ai solutions, local inference model, next-gen neural processing, advanced cognitive systems . Main AI model of NepsenX tech company.Main page of Oracus AI.
-Visit: https://oracus.pages.dev
+Visit: https://oracus.nepsenx.us.ci
 
 
 </details>
@@ -82,6 +84,8 @@ Visit: https://oracus.pages.dev
 **Focus:** Software as a Service (SaaS)
 
 NepsenX IO develops cloud-based software platforms that help individuals, creators, businesses, and organizations improve productivity and streamline digital workflows. The division focuses on secure, scalable, and user-friendly online services.
+
+Visit: https://io.nepsenx.us.ci
 
 ## Products
 
@@ -99,7 +103,7 @@ The entire ecosystem unifies user-provided source ideas with real-world intellig
 * AI-Driven Ad Posting: It determines the absolute best promotional times and automatically posts the finalized ads directly to external social channels using the provided API connections. 
 * Continuous Trend Alignment: The engine constantly monitors changing global market conditions and shifts ad spending in real time, completely eliminating the need for human supervision or manual tracking. 
 
-Visit: https://adupter.pages.dev
+Visit: https://adupter.nepsenx.us.ci
 
 </details>
 <details><summary><strong>CG</strong></summary> 
@@ -113,7 +117,7 @@ The framework creates a limitless virtual arcade fueled by community sharing and
 * Hardware-Independent Architecture: The system bypasses the local machine's limitations, processing demanding graphics and complex game mechanics smoothly without utilizing your local hardware.
 * Global User-Added Library: It features a vast, ever-expanding gaming catalog completely built and shared by global users, allowing players to instantly launch high-end titles added by the community.
 * Zero-Latency Interaction: The software employs advanced data protocols that drastically lower input delay, making real-time interactive entertainment feel as responsive as playing on physical hardware.
-* Dynamic Performance Allocation: The platform adjusts processing power automatically based on the specific graphic demands of each title, providing smooth frame rates and sharp resolutions for millions of concurrent players.
+* Dynamic Performance Allocation: The platform adjusts processing power automatically based on the specific graphic demands of each title, providing smooth frame rates and sharp resolutions for millions of concurrent players.But this time, it's find on OpenA . Mean a closed project.
 
 Visit: https://cg-nepsenx.pages.dev
 
@@ -132,7 +136,7 @@ The peer-to-peer framework operates as a holistic digital environment built upon
 * Unified Global Commerce: The commerce engine displays product listings and transactional data only after Oracus AI maps the seller's intent directly to the buyer's exact marketplace requirements.
 * Intelligent Peer-to-Peer Search: The search function uncovers global network information by asking Oracus AI to locate relevant databases across the decentralized community rather than using automated web scrapers.
 
-Visit: https://opena-nepsenx.pages.dev
+Visit: https://opena.nepsenx.us.ci
 
 </details>
 <details><summary><strong>BasiKno</strong></summary> 
@@ -150,7 +154,7 @@ The structural framework highlights advanced instructional design across five pr
 * Architecture Verification: The platform remains fully auditable for technical presentations, allowing stakeholders to evaluate the speed, flexibility, and processing loop of the AI model.
 
 
-Visit: https://basikno.pages.dev
+Visit: https://basikno.nepsenx.us.ci
 
 </details>
 <details><summary><strong>Ishahi</strong></summary> 
@@ -166,7 +170,7 @@ The ecosystem demonstrates this balance of local execution and central AI proces
 * Intelligent Quranic Analysis: When reading or displaying parts of the Quran, the system employs the open-source Oracus AI model to provide accurate contextual breakdowns, semantic insights, and phonetical assistance.
 * Dynamic Congregration Networking: The network establishes peer-to-peer communication pathways to simulate an immersive, real-time worldwide spiritual congregation for community events and broadcasts.
 * Hybrid Architecture Delivery: The engine balances local device processing with AI intelligence, proving that a faith-based ecosystem can remain lightweight while delivering heavy media and linguistic analysis on demand.
-
+But this time, it's find on OpenA . Mean a closed project.
 
 Visit: https://ishahi.pages.dev
 
@@ -184,6 +188,7 @@ The presentation framework demonstrates this secure, AI-driven virtual computing
 * Absolute Cryptographic Privacy: It encrypts all user activity data and routing lines using advanced cryptographic protocols, masking the user's footprints to guarantee completely untraceable navigation.
 * Universal AI Task Execution: The platform utilizes the open-source Oracus AI model to handle all kinds of computational work inside the V-PC, from sorting data to organizing complex live presentation assets.
 * Zero-Footprint Local Architecture: The framework ensures that no browsing history, temporary cache files, or cookies are ever saved to the local device, leaving behind a completely clean physical machine after use. 
+But this time, it's find on OpenA . Mean a closed project.
 
 Visit: https://virtubrowse.pages.dev
 
@@ -205,7 +210,7 @@ NepsenX Motors is the division of our technology group entirely dedicated to the
 * Automotive Software: The platform utilizes specialized neural frameworks to execute complex drive-by-wire functions and diagnostic processing seamlessly.
 * Innovative Transportation Systems: The network organizes adaptive localized traffic frameworks to optimize fleet routing and commercial parcel transport.
   
-
+Visit: https://Motors.nepsenx.us.ci
 
 # 4. NepsenX Techware
 
@@ -230,7 +235,7 @@ NepsenX Techware is the hardware engineering powerhouse responsible for designin
 * Future Consumer Technologies: The lab researches next-generation spatial computing interfaces and tactile wearables to shift how humans experience data.
 * Inter-Company Integration: The factory produces the parts that NepsenX Motors and other sub-company requires for its fleet.
   
-
+Visit: https://Techware.nepsenx.us.ci
 
 ## Vision Is Our Mission
 
