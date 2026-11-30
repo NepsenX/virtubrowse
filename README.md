@@ -36,7 +36,7 @@ NepsenX is an independent tech company from Bangladesh that develops SaaS produc
 
 Leadership:
 - Arafat Islam Lam — Founder & CEO: https://www.facebook.com/founder.nepsenx
-- Shawon Choudhory — Co-founder: https://www.facebook.com/md.shawon.chowdhury.947470
+- Shawon Choudhory — Co-founder & Derector: https://www.facebook.com/md.shawon.chowdhury.947470
 
 
 Visit: https://nepsenx.pages.dev
